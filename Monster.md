@@ -1,0 +1,1 @@
+the Monster is that thing in the middle of the screen he/she/it attacks you and drains your HP
